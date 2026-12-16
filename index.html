@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR" class="is-preload">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Kethelyn Gonçalves | Psicóloga · Psicoterapia On-line para Adolescentes e Adultos</title>
+    <meta name="description" content="Psicoterapia on-line com a psicóloga Kethelyn Gonçalves: atendimento ético, confidencial e sem julgamentos para adolescentes e adultos, de qualquer lugar do Brasil." />
+    <meta name="author" content="Kethelyn Gonçalves" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#F2E9E2" />
+    <link rel="canonical" href="%SITE_URL%/" />
+
+    <!-- Open Graph / redes sociais -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Kethelyn Gonçalves · Psicóloga" />
+    <meta property="og:title" content="Kethelyn Gonçalves | Psicoterapia On-line" />
+    <meta property="og:description" content="Quando a mente pede atenção, ouvir faz toda a diferença. Atendimento psicológico on-line para adolescentes e adultos." />
+    <meta property="og:url" content="%SITE_URL%/" />
+    <meta property="og:image" content="%SITE_URL%/img/og-kethelyn.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Kethelyn Gonçalves, psicóloga, sorrindo perto de uma janela" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="site.webmanifest" />
+
+    <!-- Fontes: Cormorant (display) + Manrope (texto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@400;500;600&display=swap" />
+
+    <link rel="preload" as="image" type="image/avif" href="img/kethelyn-hero-1280.avif" imagesrcset="img/kethelyn-hero-860.avif 860w, img/kethelyn-hero-1280.avif 1280w" imagesizes="100vw" fetchpriority="high" />
+    <link rel="stylesheet" href="assets/app.css" />
+
+    <!-- Esconde só a intro do hero até o JS animar (sem JS ou com movimento reduzido, tudo aparece) -->
+    <script>
+      (function () {
+        var d = document.documentElement;
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.remove('is-preload');
+        setTimeout(function () { d.classList.remove('is-preload'); }, 2500);
+      })();
+    </script>
+    <noscript><style>html.is-preload .hero__media, html.is-preload [data-hero], html.is-preload .hero__name, html.is-preload .hero__card { visibility: visible !important; }</style></noscript>
+
+    <script type="application/ld+json">%JSON_LD%</script>
+  </head>
+  <body>
+    <div id="root"><!--app--></div>
+    <script type="module" src="assets/app.js"></script>
+  </body>
+</html>
