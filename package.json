@@ -1,0 +1,21 @@
+{
+  "name": "kethelyn-goncalves-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page de psicoterapia on-line — Kethelyn Gonçalves, psicóloga",
+  "type": "module",
+  "scripts": {
+    "dev": "node build.mjs --dev",
+    "build": "node build.mjs",
+    "preview": "npx --yes serve dist",
+    "build:pages": "node build.mjs && node scripts/pages.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

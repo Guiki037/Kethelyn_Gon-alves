@@ -1,0 +1,10 @@
+{
+  "name": "Kethelyn Gonçalves · Psicóloga",
+  "short_name": "Kethelyn",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F2E9E2",
+  "theme_color": "#F2E9E2",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
